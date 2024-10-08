@@ -1,4 +1,4 @@
-# Mobile
+The **Mobile** part of this project is made with **Kotlin Android** with **Jetpack Compose**.
 
 ## Pages
 
