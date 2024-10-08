@@ -17,4 +17,8 @@ This **documentation** will **guide you through** the different parts of the pro
   * [[Pages|Mobile#pages]]
     * [[Register and Login|Mobile#login-and-register-pages]]
     * [[Main page|Mobile#main-page]]
+      * [[Home|Mobile#home-page]]
+      * [[Workspace|Mobile#workspace-page]]
+      * [[Explore|Mobile#explore-page]]
+      * [[Profile|Mobile#profile-page]]
 * [[Server]]
