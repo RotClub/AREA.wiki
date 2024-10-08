@@ -1,4 +1,4 @@
-## Area
+## AREA
 AREA is a platform that allows you to create and manage your own services. It is composed of three main parts:
 - the web interface
 - the mobile application
