@@ -19,3 +19,13 @@ The **default page** is the login page. If the **user is not logged in**, the ap
 ### Main Page
 
 This page allows the display of others while keeping the navigation bar. Each element of the navigation bar allows a new page to be displayed. There are 4 different pages: the "Home" page, the "Workspace" page, the "Explore" page, and the "Profile" page.
+
+#### Home Page
+
+#### Workspace Page
+
+This is the space where actions and reactions can be manipulated. This is done across three pages. The first page allows you to create or modify action groups. The second page is for editing an action group, adding actions and reactions. And the last page allows you to make connections to different services.
+
+#### Explore Page
+
+#### Profile Page
