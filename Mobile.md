@@ -30,4 +30,4 @@ This is the space where **actions** and **reactions** can be **manipulated**. Th
 
 #### Profile Page
 
-It is a page where the user has access to their profile. They can modify certain information about themselves or manage connections with their favorite services.
+It is a page where the **user** has access to their **profile**. They can **modify** certain **information about themselves** or **manage connections** with their favorite services.
