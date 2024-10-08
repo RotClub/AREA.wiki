@@ -1,13 +1,13 @@
 ## AREA
-AREA is a platform that allows you to create and manage your own services. It is composed of three main parts:
+**AREA** is a platform that allows you to **create and manage your own services**. It is composed of three main parts:
 - the web interface
 - the mobile application
 - and the server.
 
 ## Why "Frispy"?
-Frispy is the name of the project because it is a mix between the words "Friend" and "Spy". The idea behind this name is that the platform will be able to "spy" on your friends' video games activities and make an action when a specific event occurs.
+**Frispy** is the name of the project because it is a mix between the words **"Friend"** and **"Spy"**. The idea behind this name is that the platform will be able to **"spy" on your friends' video games activities** and **make an action** when a specific event occurs.
 
-This documentation will guide you through the different parts of the project.
+This **documentation** will **guide you through** the different parts of the project.
 
 ## Summary
 * [[Web]]
