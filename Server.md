@@ -61,7 +61,7 @@ model Reaction {
 ```
 
 ## API Routes
-The API routes are located in `/api` route.
+The API routes are located in `/api` route. All the API routes are protected using JWT session checking.
 
 ### About JSON (`/api/about.json`)
 This route is made to list all current implemented services, their actions and related reactions.
@@ -80,4 +80,5 @@ The routes architecture are the following : `/api/link/{service_name}`
 Currently, Spotify is the only service linkable.
 
 ### Service Unlinking (`/api/unlink`)
-This route is the same as [[Service Linking|Server#service-linking-apilink]]
+This route is the same as [[Service Linking|Server#service-linking-apilink]] but used to unlink services.
+Again, only Spotify is available.
