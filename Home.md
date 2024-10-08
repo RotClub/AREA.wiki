@@ -11,7 +11,15 @@ This **documentation** will **guide you through** the different parts of the pro
 
 ## Summary
 * [[Web]]
+  * [[Development process|i/Web#development-process]]
   * [[Pages|Web#pages]]
+  * [[Root|Web#root-]]
+  * [[Authentification|Web#authentification-]]
+  * [[Dashboard Home|Web#dashboard-home-dashboard]]
+  * [[Profile Settings|Web#profile-settings-dashboardprofile]]
+  * [[Workspace|Web#workspace-dashboardworkspace]]
+  * [[Explore|Web#explore-dashboardexplore]]
+  * [[Services|Web#services-dashboardservices]]
 * [[Mobile]]
   * [[Page Navigation|Mobile#page-navigation]]
   * [[Pages|Mobile#pages]]
