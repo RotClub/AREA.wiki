@@ -1,4 +1,8 @@
-# Login and Register Pages
+# Mobile
+
+## Pages
+
+### Login and Register Pages
 
 These pages are the **first pages** that the user will see when they open the app. The user can either **login or register**.
 
