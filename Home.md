@@ -14,7 +14,7 @@ This **documentation** will **guide you through** the different parts of the pro
   * [[Development process|Web#development-process]]
   * [[Pages|Web#pages]]
     * [[Root|Web#root-]]
-    * [[Authentification|Web#authentification-]]
+    * [[Authentification|Web#authentification-auth]]
     * [[Dashboard Home|Web#dashboard-home-dashboard]]
     * [[Profile Settings|Web#profile-settings-dashboardprofile]]
     * [[Workspace|Web#workspace-dashboardworkspace]]
