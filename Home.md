@@ -4,5 +4,4 @@
   * Pages
 * [[Mobile]]
   * [[Pages|Mobile#pages]]
-    * Login
-    * Register
+    * [[Register and Login|Mobile#login-and-register-pages]]
