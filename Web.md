@@ -1,5 +1,3 @@
-# Web
-
 The **Web** part of the project is made using [Svelte](https://svelte.dev/), a JavaScript framework that compiles to vanilla JavaScript and Node.js.
 
 ## Development process
