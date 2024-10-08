@@ -3,6 +3,6 @@
 * Web
   * Pages
 * [[Mobile]]
-  * Pages
+  * [[Pages|Mobile#pages]]
     * Login
     * Register
