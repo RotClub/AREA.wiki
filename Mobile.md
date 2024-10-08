@@ -1,5 +1,13 @@
 The **Mobile** part of this project is made with **Kotlin Android** with **Jetpack Compose**.
 
+## Page Navigation
+
+The application page navigation (internaly called Global Navigation) is made with the **Jetpack Compose Navigation** library.
+With it, we can navigate between pages with a **single activity** and **multiple composables**.
+Currently, the app has 3 **main** pages: **Login**, **Register** and **Home**.
+
+It is called **Global Navigation** because the **Home** âge have a navbar that have its own navigation.
+
 ## Pages
 
 ### Login and Register Pages
