@@ -13,6 +13,7 @@ This documentation will guide you through the different parts of the project.
 * [[Web]]
   * [[Pages|Web#pages]]
 * [[Mobile]]
+  * [[Page Navigation|Mobile#page-navigation]]
   * [[Pages|Mobile#pages]]
     * [[Register and Login|Mobile#login-and-register-pages]]
 * [[Server]]
