@@ -16,4 +16,5 @@ This **documentation** will **guide you through** the different parts of the pro
   * [[Page Navigation|Mobile#page-navigation]]
   * [[Pages|Mobile#pages]]
     * [[Register and Login|Mobile#login-and-register-pages]]
+    * [[Main page|Mobile#main-page]]
 * [[Server]]
