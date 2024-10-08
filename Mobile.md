@@ -6,7 +6,7 @@ The application page navigation (internaly called Global Navigation) is made wit
 With it, we can navigate between pages with a **single activity** and **multiple composables**.
 Currently, the app has 3 **main** pages: **Login**, **Register** and **Home**.
 
-It is called **Global Navigation** because the **Home** âge have a navbar that have its own navigation.
+It is called **Global Navigation** because the **Home** page have a navbar that have its own navigation.
 
 ## Pages
 
