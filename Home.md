@@ -2,7 +2,7 @@
 
 * Web
   * Pages
-* Mobile
+* [[Mobile]]
   * Pages
     * Login
     * Register
