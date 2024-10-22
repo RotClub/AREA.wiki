@@ -30,3 +30,5 @@ This **documentation** will **guide you through** the different parts of the pro
       * [[Explore|Mobile#explore-page]]
       * [[Profile|Mobile#profile-page]]
 * [[Server]]
+  * [[Database]]
+  * [[API Routes]]
