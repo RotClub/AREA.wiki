@@ -32,3 +32,7 @@ This **documentation** will **guide you through** the different parts of the pro
 * [[Server]]
   * [[Database|Server#database]]
   * [[API Routes|Server#api-routes]]
+    * [[About JSON|Server#about-json-apiaboutjson]]
+    * [[Authentification|Server#authentication-apiauth]]
+    * [[Service Linking|Server#service-linking-apilink]]
+    * [[Service Unlinking|Server#service-unlinking-apiunlink]]
