@@ -91,10 +91,10 @@ This route is made to encapsulate all the authentication methods for the API use
   - Required body: (JSON)
       ```json
       {
-          email: string,
-          password: string,
-          username: string,
-          role: "USER"
+          "email": "string",
+          "password": "string",
+          "username": "string",
+          "role": "USER"
       }
       ```
 - `GET /api/auth/logout`: Logout the user. (deletes their token)
@@ -112,9 +112,9 @@ This route is made to encapsulate all the authentication methods for the API use
     - Required body: (JSON)
         ```json
         {
-            email: string,
-            password: string,
-            username: string
+            "email": "string",
+            "password": "string",
+            "username": "string"
         }
         ```
 
@@ -145,7 +145,7 @@ This route is made to encapsulate all the program routes for the user.
     - Required body: (JSON)
         ```json
         {
-            name: string
+            "name": "string"
         }
         ```
 - `DELETE /api/program/{program_id}`: Delete a program.
@@ -157,7 +157,7 @@ This route is made to encapsulate all the program routes for the user.
     - Required body: (JSON)
         ```json
         {
-            name: string
+            "name": "string"
         }
         ```
 - `PUT /api/program/{program_id}/node`: Add a node to a program.
@@ -166,9 +166,9 @@ This route is made to encapsulate all the program routes for the user.
     - Required body: (JSON)
         ```json
         {
-            isAction || isReaction: boolean (true),
-            id || reactionId: number,
-            metadata: JSON
+            "isAction || isReaction": "boolean (true)",
+            "id || reactionId": "number",
+            "metadata": "JSON"
         }
         ```
 - `DELETE /api/program/{program_id}/node`: Delete a node from a program.
@@ -177,8 +177,8 @@ This route is made to encapsulate all the program routes for the user.
     - Required body: (JSON)
         ```json
         {
-            isAction || isReaction: boolean (true),
-            id: number
+            "isAction || isReaction": "boolean (true)",
+            "id": "number"
         }
         ```
 - `PATCH /api/program/{program_id}/node`: Update a node from a program.
@@ -187,9 +187,9 @@ This route is made to encapsulate all the program routes for the user.
     - Required body: (JSON)
         ```json
         {
-            isAction || isReaction: boolean (true),
-            id: number,
-            metadata: JSON
+            "isAction || isReaction": "boolean (true)",
+            "id": "number",
+            "metadata": "JSON"
         }
         ```
 
