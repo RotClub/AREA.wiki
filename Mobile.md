@@ -29,7 +29,15 @@ This is the **default page** of the app when the user is logged in. It shows to 
 
 #### Workspace Page
 
-This is the space where **actions** and **reactions** can be **manipulated**. This is done across three pages. The first page allows you to **create** or **modify action groups**. The second page is for **editing** an **action group**, **adding actions**. And the last page allows you to **add reactions**.
+This is the space where **programs** are listed. Programs names can be modified and there is an edit button at the right of each program. When the edit button is clicked, the user is redirected to the **program page**.
+
+##### Program Page
+
+This page allows the user to see all actions and reactions of the program. Actions are node and reactions are subnode. The user can **add**, **edit** or **delete** nodes.
+
+##### Add Action / Reaction Page
+
+This page allows the user to **add an action or reaction** to the program. The user can show sections of services and select an action or reaction from a service.
 
 #### Profile Page
 
@@ -42,3 +50,15 @@ It contains an **input field** to change the **api url**, and a **button to save
 ## Api Connection
 
 The app uses the **Retrofit** to connect to the **api**. Which is a Kotlin library that simplifies the connection to an api. For more information about the api itself, please refer to the [[API Routes|Server#api-routes]]
+
+## Data Management
+
+The app uses **SharedPreferences** to store the user's **token**. This token is used to **authenticate** the user when they make a **request to the api**. It uses it to auto login the user when they open the app if the token is still valid. A wrapper class have been made to simplify the use of SharedPreferences.
+
+## Service Linking
+
+When the user wants to **link a service** to the app, he can click on the link button on the **profile page**. The app will open the external browser to the concerned service's **authorization page**. When the user **accepts the authorization**, the service will redirect the user to the **callback url**, the server will then recognize the Android device and so redirect the user to the **deeplink** of the app, that will reopen the app to the profile page.
+
+### Deep Linking
+
+The app uses **Deep Linking** to redirect the user to the app when the user is redirected from the service's authorization page. The app only have one deeplink to redirect the user to the profile page. When the browser redirect to `https://area-app.vercel.app/app/redirect/`, the deeplink is triggered.
