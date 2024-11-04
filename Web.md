@@ -59,10 +59,6 @@ This is where the user can create, edit and delete programs. It contains the fol
  - Program editor
  - Debug Actions/Reactions
 
-### Explore (`/dashboard/explore`)
-
-This is where users can find examples of programs that we provide, they can import them to their workspace and modify them.
-
 ### Services (`/dashboard/services`)
 
 This is where users can connect their services to the platform.
@@ -71,5 +67,6 @@ Current services include:
  - Spotify
  - Steam
  - Battle.net
- - Epic Games
- - Riot Games
+ - Twitch
+ - Reddit
+ - Discord
