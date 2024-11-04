@@ -83,8 +83,8 @@ This route is made to encapsulate all the authentication methods for the API use
   - Required body: (JSON)
       ```json
       {
-          email: string,
-          password: string
+          "email": "string",
+          "password": "string"
       }
       ```
 - `POST /api/auth/register`: Register the user using JWT encryption.
