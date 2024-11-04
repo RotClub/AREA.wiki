@@ -22,12 +22,23 @@ This page allows the display of others while keeping the **navigation bar**. Eac
 
 #### Home Page
 
+This is the **default page** of the app when the user is logged in. It shows to the user different **panels** that contain information about thier account. It contains :
+- Connected services
+- Programs statistics
+- Profile information
+
 #### Workspace Page
 
 This is the space where **actions** and **reactions** can be **manipulated**. This is done across three pages. The first page allows you to **create** or **modify action groups**. The second page is for **editing** an **action group**, **adding actions**. And the last page allows you to **add reactions**.
 
-#### Explore Page
-
 #### Profile Page
 
-It is a page where the **user** has access to their **profile**. They can **modify** certain **information about themselves**, **manage connections** with their favorite services or **log out**. 
+It is a page where the **user** has access to their **profile**. They can **modify** certain **information about themselves**, **manage connections** with their favorite services or **log out**.
+
+#### Settings Page
+
+It contains an **input field** to change the **api url**, and a **button to save** the new url. When the button is clicked, the app will **try to connect** to the new url to **check if it is valid**. If it is, the app will save the new url. If it is not, the input field will be highlighted in red.
+
+## Api Connection
+
+The app uses the **Retrofit** to connect to the **api**. Which is a Kotlin library that simplifies the connection to an api. For more information about the api itself, please refer to the [[API Routes|Server#api-routes]]
