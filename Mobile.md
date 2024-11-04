@@ -1,4 +1,5 @@
 The **Mobile** part of this project is made with **Kotlin Android** with **Jetpack Compose**.
+The **app** is accessible from the **Home page** of the **website**.
 
 ## Page Navigation
 
